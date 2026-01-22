@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Dependencias (Frontend y Backend)
+node_modules/
+__pycache__/
+*.pyc
+
+# Variables de entorno (Seguridad)
+.env
+.env.local
+
+# Archivos de sistema y logs
+.DS_Store
+*.log
+dist/
+build/
